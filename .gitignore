@@ -1,0 +1,122 @@
+
+# ==========================================
+# PYTHON
+# ==========================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python package/build
+*.egg-info/
+.eggs/
+build/
+dist/
+wheels/
+pip-wheel-metadata/
+
+# Python testing and linting
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# ==========================================
+# NODE.JS / REACT / FRONTEND
+# ==========================================
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+.output/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# Package manager caches
+.npm/
+.pnpm-store/
+.yarn/
+
+# ==========================================
+# ENVIRONMENT VARIABLES / SECRETS
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ==========================================
+# DATABASE / AI DATA / UPLOADS
+# ==========================================
+*.db
+*.sqlite
+*.sqlite3
+
+# Root data directory
+/data/uploads/*
+/data/chroma/*
+/data/models/*
+!/data/uploads/.gitkeep
+!/data/chroma/.gitkeep
+!/data/models/.gitkeep
+
+# Backend data directory
+/backend/data/uploads/*
+/backend/data/chroma/*
+/backend/data/models/*
+!/backend/data/uploads/.gitkeep
+!/backend/data/chroma/.gitkeep
+!/backend/data/models/.gitkeep
+
+# AI model and embedding caches
+.cache/
+huggingface_cache/
+transformers_cache/
+
+# ==========================================
+# LOGS
+# ==========================================
+*.log
+logs/
+
+# ==========================================
+# IDE / EDITOR
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================================
+# OPERATING SYSTEM
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# DOCKER / TEMPORARY FILES
+# ==========================================
+*.pid
+*.seed
+tmp/
+temp/
